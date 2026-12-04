@@ -22,5 +22,5 @@ setup(
     maintainer_email='pedro@kiwibot.com',
     description='asyncio support for rclpy on ROS 2 Humble (ros2/rclpy#1620 backport)',
     license='Apache-2.0',
-    tests_require=['pytest'],
+    extras_require={'test': ['pytest']},
 )
